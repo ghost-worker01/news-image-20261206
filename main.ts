@@ -5,9 +5,11 @@
 // The output directory itself is never removed or renamed, only created
 // if missing, so the program also works when /output is a mount point
 // owned by someone else. The image is the whole entry: it carries the
-// date, the lead story (Reko Diq mine siege ends) and four more stories
-// (Bitcoin below $42,000, Gambia count, Fujian tunnel fire, Doha Forum
-// closes), all drawn, no AI text.
+// date, a 5-news sub-headline, a UTC timeline and big IN NUMBERS, three
+// lead cards with drawn scenes (Reko Diq mine, Gambia ballot, F-16
+// rescue) and 10 more pictured stories (Bitcoin at $40,833, Barrow
+// leading Gambia's count, the F-16 friendly-fire probe, the Farasan port
+// strike, the Doha Forum closes), all drawn, no AI text.
 import { copyFileSync as duplicateFile, mkdirSync as createDir } from "node:fs";
 import { dirname as dirNameOf, join as joinSegments } from "node:path";
 import { fileURLToPath as fileUrlToFsPath } from "node:url";
